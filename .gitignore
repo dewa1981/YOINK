@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.DS_Store
+
+# a vault written by `yoink demo` into the repo, and anything under .yoink/
+demo-vault/
+.yoink/
+
+# intermediate frames from scripts/screens.py
+assets/frames/
