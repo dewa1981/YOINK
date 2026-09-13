@@ -9,6 +9,12 @@ Some of those notes make a claim about the future. Those settle themselves.
 
 `python 3.10+` · `zero dependencies` · `MIT`
 
+**$YOINK** on Robinhood Chain · chain id 4663
+
+`0xF82baa01dA3f80C547F5826d47BcBb521A6848A5`
+
+<sub>the program does not touch it — <a href="#yoink">what that means</a></sub>
+
 </div>
 
 ---
@@ -381,6 +387,28 @@ is either a capture or a number the code produced.
 (Each animation also ships as an mp4 next to its gif — `assets/panes.mp4`,
 `assets/graph.mp4`, `assets/chain.mp4` — for when the gif's palette is not
 kind enough to the text.)
+
+---
+
+## $YOINK
+
+| | |
+|---|---|
+| contract | `0xF82baa01dA3f80C547F5826d47BcBb521A6848A5` |
+| chain | Robinhood Chain · id 4663 |
+
+**The program does not touch it.** yoink holds no key, has no wallet, and cannot
+sign a transaction — `src/yoink/chain.py` has four JSON-RPC methods and all four
+read, which a test enforces by parsing the file. Nothing here checks a balance
+before letting you write a note. Nothing here works differently if you hold the
+token or if you never do. The vault is markdown in a folder either way.
+
+The address is above so it sits in one place, spelled in full and checksummed,
+rather than in a reply somewhere that can be edited. Copy it from here, check it
+against the chain yourself before sending anything anywhere, and trust the block
+explorer over any page — this one included.
+
+That habit is the entire subject of the rest of this README.
 
 ---
 
