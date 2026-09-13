@@ -386,13 +386,6 @@ kind enough to the text.)
 
 ---
 
-## $YOINK
-
-| | |
-|---|---|
-| contract | `0xF82baa01dA3f80C547F5826d47BcBb521A6848A5` |
-| chain | Robinhood Chain · id 4663 |
-
 **The program does not touch it.** yoink holds no key, has no wallet, and cannot
 sign a transaction — `src/yoink/chain.py` has four JSON-RPC methods and all four
 read, which a test enforces by parsing the file. Nothing here checks a balance
