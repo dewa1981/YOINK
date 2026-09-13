@@ -9,10 +9,6 @@ Some of those notes make a claim about the future. Those settle themselves.
 
 `python 3.10+` · `zero dependencies` · `MIT`
 
-**$YOINK** on Robinhood Chain · chain id 4663
-
-`0xF82baa01dA3f80C547F5826d47BcBb521A6848A5`
-
 <sub>the program does not touch it — <a href="#yoink">what that means</a></sub>
 
 </div>
