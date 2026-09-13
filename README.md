@@ -37,7 +37,7 @@ yoink               # open it
 ```
 
 <div align="center">
-<img src="assets/terminal.gif" alt="yoink running in a terminal" width="900">
+<img src="assets/panes.gif" alt="the four panes of yoink" width="900">
 </div>
 
 ---
@@ -139,12 +139,27 @@ badly when it goes the other way, which is the point.
 Every figure above comes out of `yoink demo` on a fixed seed.
 `python scripts/figures.py --check` fails if this page and the code disagree.
 
+<div align="center">
+<img src="assets/graph.gif" alt="the demo vault drawn as a graph, with the dead notes lit" width="900">
+</div>
+
+<div align="center">
+<sub>The same vault as a graph — notes and tags as nodes. The gold cloud is
+<code>#inbox</code>: twenty-one things saved once, linked to nothing, never
+reopened. Sixty per cent of the vault.</sub>
+</div>
+
 ---
 
 ## The terminal
 
 <div align="center">
-<img src="assets/terminal.png" alt="the four panes" width="880">
+<img src="assets/terminal.png" alt="the four panes, captured from a real terminal" width="880">
+</div>
+
+<div align="center">
+<sub>Not a mock-up: a pseudo terminal, opened by <code>scripts/screens.py</code>,
+with yoink running inside it.</sub>
 </div>
 
 The header carries the pulse at all times — on the demo vault it reads:
@@ -169,10 +184,6 @@ every pane glowed, none of them would mean anything.
 `r` rescans from disk, so editing a note in Obsidian in another window and
 pressing `r` shows the change. There is no index to go stale, because there is
 no index.
-
-<div align="center">
-<img src="assets/claims.png" alt="the claims filter" width="880">
-</div>
 
 ---
 
@@ -233,6 +244,14 @@ without writing down where you got it.
 
 `chain:` reads a public EVM chain over JSON-RPC, and exists for one reason: a
 block height is a number **nobody in this repository controls.**
+
+<div align="center">
+<img src="assets/chain.gif" alt="a claim settling against a chain, call by call" width="900">
+</div>
+
+<div align="center">
+<sub>Every call on the wire, and the answer written back into the note.</sub>
+</div>
 
 | network | chain id |
 |---|---|
@@ -348,11 +367,20 @@ python -m unittest discover -s tests -t .      # 201 tests, no network, under a 
 python scripts/figures.py --check              # the README agrees with the code
 ```
 
-Every terminal on this page is a real capture, not a mock-up. `scripts/screens.py`
-opens a pseudo terminal, runs yoink inside it, presses keys, and photographs what
-comes back. If a pane is misaligned here, it is misaligned in the app.
+`scripts/screens.py` opens a pseudo terminal, runs yoink inside it, presses keys,
+and photographs what comes back. The still in **The terminal** is one of those:
+not a mock-up, and if a pane is misaligned there it is misaligned in the app.
 
-(The banner at the top is the one drawn thing — artwork, not a screenshot.)
+The three animations are the other kind of picture — **visualisations, drawn to
+explain**. They use the same demo vault and the same numbers, but they are not
+recordings of the program, and the graph view one of them shows is a way of
+looking at the vault rather than a pane you can press a key to reach. The banner
+is artwork too. Those four are the drawn things on this page; everything else
+is either a capture or a number the code produced.
+
+(Each animation also ships as an mp4 next to its gif — `assets/panes.mp4`,
+`assets/graph.mp4`, `assets/chain.mp4` — for when the gif's palette is not
+kind enough to the text.)
 
 ---
 
