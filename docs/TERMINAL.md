@@ -92,6 +92,11 @@ clipping one in half. Below that it will still run; it will just be cramped.
 keys, and replays the bytes that come back through a terminal emulator —
 colours and all. The grid of characters is then drawn as a PNG.
 
-No terminal in the README is a mock-up. If a pane is misaligned there, it is
-misaligned here. The banner is the one exception, and it is artwork rather than
-a screenshot of anything.
+That still is not a mock-up: if a pane is misaligned there, it is misaligned
+here.
+
+The animated pictures on that page are a different thing — visualisations drawn
+to explain how the vault and a settlement work, over the same demo vault and the
+same numbers. They are not recordings of this program, and the graph view one of
+them shows is a way of looking at a vault rather than a pane in the app. The
+banner is artwork as well.
